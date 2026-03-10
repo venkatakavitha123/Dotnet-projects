@@ -1,0 +1,15 @@
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\bin\Debug\net10.0\RestaurantAnalysis.exe
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\bin\Debug\net10.0\RestaurantAnalysis.deps.json
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\bin\Debug\net10.0\RestaurantAnalysis.runtimeconfig.json
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\bin\Debug\net10.0\RestaurantAnalysis.dll
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\bin\Debug\net10.0\RestaurantAnalysis.pdb
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\RestaurantAnalysis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\RestaurantAnalysis.AssemblyInfoInputs.cache
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\RestaurantAnalysis.AssemblyInfo.cs
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\RestaurantAnalysis.csproj.CoreCompileInputs.cache
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\RestaurantAnalysis.dll
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\refint\RestaurantAnalysis.dll
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\RestaurantAnalysis.pdb
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\RestaurantAnalysis.genruntimeconfig.cache
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\obj\Debug\net10.0\ref\RestaurantAnalysis.dll
+C:\Users\venka\source\repos\RestaurantAnalysis\RestaurantAnalysis\bin\Debug\net10.0\cleandata_zomato.csv
