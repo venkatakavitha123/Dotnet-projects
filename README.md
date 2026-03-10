@@ -26,11 +26,11 @@ The goal of this project is to analyze restaurant data and visualize insights su
 ## Project Structure
 
 RestaurantAnalysis
-│
-├── Program.cs (C# data analysis using LINQ)
-├── cleandata_zomato.csv (dataset)
-├── dashboard.py (Streamlit dashboard)
-└── RestaurantAnalysis.csproj
+
+Program.cs (C# data analysis using LINQ)
+cleandata_zomato.csv (dataset)
+dashboard.py (Streamlit dashboard)
+RestaurantAnalysis.csproj
 
 ## How to Run
 
